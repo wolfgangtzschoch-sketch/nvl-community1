@@ -1,0 +1,14 @@
+nvl-community
+│
+├─ index.html
+├─ regeln.html
+├─ admins.html
+├─ spenden.html
+├─ banner.jpg
+│
+└─ icons
+   ├─ gta5.png
+   ├─ minecraft.png
+   ├─ dayz.png
+   ├─ 7daystodie.png
+   └─ planetcrafter.png
